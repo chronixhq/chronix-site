@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand-navy: #1b2635;
+    --color-brand-dark: #141c27;
+    --color-brand-blue: #5b89d8;
+
+    /* Accessibility: Slightly lighter grays for better contrast on dark backgrounds */
+    --color-gray-400: #b1b7c1;
+    --color-gray-500: #949ba8;
+}
+
+/* 1. Global Page Background (Homepage/Custom Pages) */
+html, body {
+    background-color: var(--color-brand-navy);
+    color: white;
+}
+

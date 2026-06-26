@@ -1,0 +1,60 @@
+---
+/* src/components/Footer.astro */
+import { Image } from 'astro:assets';
+import logo from '../assets/Chronix-white.png';
+const currentYear = new Date().getFullYear();
+---
+
+<footer class="bg-[#141c27] border-t border-white/5 pt-16 pb-8 px-8 mt-24">
+    <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+
+        <div class="col-span-1 md:col-span-1">
+            <Image src={logo} alt="Chronix" class="h-6 w-auto mb-4 opacity-90" />
+            <p class="text-gray-400 text-sm leading-relaxed">
+                High-performance task automation and scheduling with zero dependencies.
+            </p>
+        </div>
+
+        <div>
+            <h2 class="text-white font-bold mb-4 text-sm tracking-widest">Resources</h2>
+            <ul class="space-y-2 text-sm text-gray-400 font-medium">
+                <li><a href="/download" class="hover:text-white transition">Downloads</a></li>
+                <li><a href="/pricing" class="hover:text-white transition">Open Source</a></li>
+                <li><a href="/faq" class="hover:text-white transition">FAQ</a></li>
+                <li><a href="/features_and_capabilities" class="hover:text-white transition">Features & Capabilities</a></li>
+                <li><a href="/help" class="hover:text-white transition">Getting Started</a></li>
+                <li><a href="/reference" class="hover:text-white transition">Reference Manual</a></li>
+                <li><a href="/about" class="hover:text-white transition">Core Philosophy</a></li>
+            </ul>
+        </div>
+        <div>
+            <h2 class="text-white font-bold mb-4 text-sm">Capabilities</h2>
+            <ul class="space-y-2 text-sm text-gray-400">
+                <li class="hover:text-gray-300 transition">SQL Orchestration</li>
+                <li class="hover:text-gray-300 transition">Shell & SSH Scripting</li>
+                <li class="hover:text-gray-300 transition">Web Tasks</li>
+                <li class="hover:text-gray-300 transition">Agent WebSocket System</li>
+            </ul>
+        </div>
+
+        <div>
+            <h2 class="text-white font-bold mb-4 text-sm">Community</h2>
+            <ul class="space-y-2 text-sm text-gray-400">
+                <li><a href="https://github.com/chronixhq/chronix" target="_blank" class="hover:text-white transition">GitHub</a></li>
+                <li><a href="https://github.com/chronixhq/chronix/issues" target="_blank" class="hover:text-white transition">Issues</a></li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-gray-500 text-xs text-center md:text-left">
+            &copy; {currentYear} Chronix. Open source under the ISC License. Self-contained sovereignty.
+        </p>
+        <div class="flex flex-wrap justify-center md:justify-end gap-4 md:gap-8 text-[10px] text-gray-500 uppercase tracking-widest font-bold">
+            <a href="/privacy" class="hover:text-white transition">Privacy Policy</a>
+            <a href="/terms" class="hover:text-white transition">Terms of Service</a>
+            <span>Integrated Persistence Engine Active</span>
+        </div>
+    </div>
+
+</footer>

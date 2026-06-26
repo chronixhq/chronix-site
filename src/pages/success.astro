@@ -1,0 +1,40 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+    title="Thank You | Chronix"
+    description="Your request has been securely received. Thank you for your interest in the Chronix sovereign automation platform."
+>
+    <section class="max-w-3xl mx-auto px-8 py-32 text-center">
+        <div class="inline-flex items-center justify-center w-20 h-20 bg-brand-blue/10 rounded-full mb-8">
+            <svg class="w-10 h-10 text-brand-blue" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+        </div>
+
+        <h1 class="text-5xl font-bold mb-6 tracking-tight text-white">You're on the List!</h1>
+
+        <div class="space-y-6 text-gray-400 text-lg leading-relaxed max-w-xl mx-auto">
+            <p>
+                Thank you for your interest in Chronix. Your request has been securely received by our system.
+            </p>
+
+            <p class="text-base">
+                If you signed up for updates, we will only use your email for relevant Chronix release, security, and project notices.
+            </p>
+        </div>
+
+        <div class="mt-12 pt-12 border-t border-white/10">
+            <p class="text-sm text-gray-500 mb-6">While you wait, explore the documentation:</p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="/help" class="px-6 py-3 bg-white/5 hover:bg-white/10 rounded-xl transition-all border border-white/10 text-white font-medium">
+                    Read the Guides
+                </a>
+                <a href="/" class="px-6 py-3 text-gray-400 hover:text-white transition-all font-medium">
+                    Back to Home
+                </a>
+            </div>
+        </div>
+    </section>
+</Layout>

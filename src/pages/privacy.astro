@@ -1,0 +1,53 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+    title="Privacy Policy | Chronix"
+    description="Read the Chronix Privacy Policy to learn about our commitment to local-first data sovereignty and how we protect your automation data."
+>
+    <section class="max-w-3xl mx-auto px-8 py-24">
+        <h1 class="text-4xl font-bold mb-8">Privacy Policy</h1>
+        <div class="prose prose-invert prose-indigo text-gray-400 space-y-6">
+            <p>Last Updated: January 2026</p>
+
+            <h2 class="text-white text-xl font-bold mt-8">1. Local-First Data Sovereignty</h2>
+            <p>
+                Chronix is designed as a self-contained application. All task data, connection credentials, and execution histories are stored in a localized <strong>SQLite</strong> database within your defined data directory. We do not have access to your automation logic, credentials, or execution logs.
+            </p>
+
+            <h2 class="text-white text-xl font-bold mt-8">2. Data Collection and Usage</h2>
+            <p>
+                <strong>The Software:</strong> The Chronix binary does not "phone home" or transmit your data to our servers. Any data collected by the software remains on your infrastructure.
+            </p>
+            <p>
+                <strong>Website Analytics:</strong> Our website (chronixhq.com) may collect basic, anonymous traffic data (such as browser type, referring page, and time spent on site) to help us improve our documentation and user experience. We do not collect personally identifiable information (PII) unless you voluntarily provide it through the update form.
+            </p>
+
+            <h2 class="text-white text-xl font-bold mt-8">3. Security & Encryption</h2>
+            <p>
+                Your credentials and SSH keys are encrypted at rest using a master key unique to your installation. Communication between the Chronix Server and Agents is secured via <strong>TLS-encrypted WebSockets</strong> and <strong>Ed25519-signed</strong> identities. We recommend following our security guidelines for managing your master key.
+            </p>
+
+            <h2 class="text-white text-xl font-bold mt-8">4. Third-Party Services</h2>
+            <p>
+                If you configure Chronix to use third-party notification services (such as Twilio, Plivo, or Telnyx for SMS, or an external SMTP server for email), your data will be subject to the privacy policies of those respective providers.
+            </p>
+
+            <h2 class="text-white text-xl font-bold mt-8">5. Your Rights</h2>
+            <p>
+                Since your data is stored locally, you have full control over it. You can view, export, or delete your data at any time by managing your local data directory.
+            </p>
+
+            <h2 class="text-white text-xl font-bold mt-8">6. Changes to This Policy</h2>
+            <p>
+                We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new policy on this page and updating the "Last Updated" date.
+            </p>
+
+            <h2 class="text-white text-xl font-bold mt-8">7. Contact Us</h2>
+            <p>
+                If you have any questions about this Privacy Policy, please contact us at support@chronixhq.com.
+            </p>
+        </div>
+    </section>
+</Layout>

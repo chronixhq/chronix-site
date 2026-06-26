@@ -1,0 +1,60 @@
+---
+/* src/components/Nav.astro */
+import { Image } from 'astro:assets';
+import logo from '../assets/Chronix-white.png';
+---
+<nav class="flex items-center justify-between px-8 py-6 max-w-7xl mx-auto w-full relative z-50">
+    <a href="/" class="hover:opacity-80 transition shrink-0">
+        <Image src={logo} alt="Chronix" class="h-8 w-auto" />
+    </a>
+
+    <!-- Mobile Menu Toggle -->
+    <button id="menu-toggle" class="lg:hidden text-white p-2 focus:outline-none" aria-label="Toggle Menu">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+        </svg>
+    </button>
+
+    <!-- Navigation Links -->
+    <div id="nav-links" class="hidden lg:flex items-center gap-8 absolute lg:relative top-full left-0 w-full lg:w-auto bg-brand-navy lg:bg-transparent px-8 lg:px-0 py-6 lg:py-0 border-b border-white/5 lg:border-none">
+        <div class="flex flex-col lg:flex-row items-start lg:items-center gap-6 lg:gap-8 w-full">
+            <a href="/download" class="text-sm font-medium hover:text-brand-blue transition">Download</a>
+            <a href="/features_and_capabilities" class="text-sm font-medium hover:text-brand-blue transition">Features & Capabilities</a>
+            <a href="/help" class="text-sm font-medium hover:text-brand-blue transition">Documentation</a>
+            <a href="/reference" class="text-sm font-medium hover:text-brand-blue transition">Reference</a>
+            <a href="/pricing" class="text-sm font-medium hover:text-brand-blue transition">Open Source</a>
+            <a href="/faq" class="text-sm font-medium hover:text-brand-blue transition">FAQ</a>
+            <a href="/about" class="text-sm font-medium hover:text-brand-blue transition">About Chronix</a>
+            <a href="https://github.com/chronixhq/chronix" class="text-sm font-medium hover:text-brand-blue transition">GitHub</a>
+        </div>
+    </div>
+</nav>
+
+<script>
+    const menuToggle = document.getElementById('menu-toggle');
+    const navLinks = document.getElementById('nav-links');
+    const navItems = navLinks?.querySelectorAll('a');
+
+    if (menuToggle && navLinks) {
+        // Toggle menu
+        menuToggle.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.toggle('hidden');
+        });
+
+        // Close menu when clicking a link
+        navItems?.forEach(item => {
+            item.addEventListener('click', () => {
+                navLinks.classList.add('hidden');
+            });
+        });
+
+        // Close menu when clicking outside
+        document.addEventListener('click', (e) => {
+            const isClickInside = navLinks.contains(e.target as Node) || menuToggle.contains(e.target as Node);
+            if (!isClickInside && !navLinks.classList.contains('hidden')) {
+                navLinks.classList.add('hidden');
+            }
+        });
+    }
+</script>

@@ -1,0 +1,56 @@
+/* src/styles/custom-starlight.scss */
+
+// The Chronix Brand Palette
+$brand-navy: #1b2635;
+$brand-dark: #141c27;
+$brand-blue: #5b89d8;
+
+:root {
+   /* Main Backgrounds - Force Starlight to use Chronix App Navy */
+   --sl-color-bg: #{$brand-navy} !important;
+   --sl-color-bg-nav: #{$brand-dark} !important;
+   --sl-color-bg-sidebar: #{$brand-dark} !important;
+
+   /* Accent Colors - Match your "New Connection" buttons */
+   --sl-color-accent-low: #{scale-color($brand-blue, $lightness: -60%)} !important;
+   --sl-color-accent: #{$brand-blue} !important;
+   --sl-color-accent-high: #{scale-color($brand-blue, $lightness: 40%)} !important;
+}
+
+// Force the main content areas to lose the default black background
+[data-theme='dark'] {
+   .main-frame,
+   .page,
+   .content-panel {
+      background-color: var(--sl-color-bg) !important;
+   }
+
+   // Clean up the header border to match the app's clean look
+   header.header {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.05) !important;
+   }
+}
+
+// Targets the Starlight logo container
+.header img {
+   height: 1.5rem !important; // Shrinks it to a professional height
+   width: auto !important;   // Maintains aspect ratio
+}
+
+/* Make the sidebar feel more integrated like the App Sidebar */
+.sidebar-content {
+   background-color: #141c27 !important; /* Slightly darker navy */
+
+   // Highlight the active doc page with your app blue
+   .sidebar-link[aria-current="page"] {
+      background-color: rgba(91, 137, 216, 0.1) !important;
+      color: #5b89d8 !important;
+      border-inline-start: 2px solid #5b89d8 !important;
+   }
+}
+
+/* Style code blocks to match the app's terminal/CLI feel */
+pre {
+   background-color: #0d1117 !important;
+   border: 1px solid rgba(255, 255, 255, 0.05) !important;
+}

@@ -1,0 +1,59 @@
+---
+import Layout from '../layouts/Layout.astro';
+import BetaButton from '../components/BetaButton.astro';
+---
+
+<Layout 
+    title="Download Chronix | Self-Contained Automation"
+    description="Download the single binary for Chronix on Linux, macOS, or Windows. Start your self-contained automation journey in seconds."
+>
+    <section class="max-w-6xl mx-auto px-8 py-24">
+        <div class="text-center mb-16">
+            <h1 class="text-5xl font-bold mb-6 tracking-tight">Get Chronix</h1>
+            <p class="text-gray-400 text-xl max-w-2xl mx-auto">
+                Download the single binary for your platform. No external databases, no complex runtimes. Just pure automation.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
+            <div class="bg-white/[0.02] border border-white/10 p-8 rounded-3xl flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-6 text-brand-blue">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 3v2m6-2v2M9 19v2m6-2v2M5 9H3m2 6H3m18-6h-2m2 6h-2M7 19h10a2 2 0 002-2V7a2 2 0 00-2-2H7a2 2 0 00-2 2v10a2 2 0 002 2zM9 9h6v6H9V9z" /></svg>
+                </div>
+                <h2 class="text-xl font-bold mb-2">Linux</h2>
+                <p class="text-gray-500 text-sm mb-6">x86_64, ARM64</p>
+                <a href="/beta" class="w-full py-3 px-6 bg-white/5 border border-white/10 rounded-xl font-bold hover:bg-white/10 transition">View Public Builds</a>
+            </div>
+
+            <div class="bg-white/[0.02] border border-white/10 p-8 rounded-3xl flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-6 text-brand-blue">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z" /></svg>
+                </div>
+                <h2 class="text-xl font-bold mb-2">macOS</h2>
+                <p class="text-gray-500 text-sm mb-6">Apple Silicon, Intel</p>
+                <a href="/beta" class="w-full py-3 px-6 bg-white/5 border border-white/10 rounded-xl font-bold hover:bg-white/10 transition">View Public Builds</a>
+            </div>
+
+            <div class="bg-white/[0.02] border border-white/10 p-8 rounded-3xl flex flex-col items-center text-center">
+                <div class="w-12 h-12 mb-6 text-brand-blue">
+                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                </div>
+                <h2 class="text-xl font-bold mb-2">Windows</h2>
+                <p class="text-gray-500 text-sm mb-6">x64 (.exe)</p>
+                <a href="/beta" class="w-full py-3 px-6 bg-white/5 border border-white/10 rounded-xl font-bold hover:bg-white/10 transition">View Public Builds</a>
+            </div>
+        </div>
+        <BetaButton />
+        <div class="bg-brand-blue/10 border border-brand-blue/20 rounded-3xl p-10 max-w-4xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="text-left">
+                    <h2 class="text-2xl font-bold mb-2">Install via Terminal</h2>
+                    <p class="text-gray-400 text-sm">Quickly install the latest stable version of Chronix on Linux or macOS.</p>
+                </div>
+                <div class="bg-black/40 px-6 py-4 rounded-xl font-mono text-sm text-brand-blue border border-white/5">
+                    curl -fsSL https://chronixhq.com/install.sh | sh
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>

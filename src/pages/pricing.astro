@@ -1,0 +1,64 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+    title="Open Source | Chronix"
+    description="Chronix is fully open source. No paid editions, no subscriptions, no license keys, and no feature gates."
+>
+    <section class="max-w-6xl mx-auto px-8 py-16 md:py-24">
+        <div class="text-center mb-12 md:mb-16">
+            <div class="inline-block px-4 py-1.5 mb-6 text-xs font-bold tracking-widest uppercase bg-brand-blue/10 text-brand-blue border border-brand-blue/20 rounded-full">
+                Open Source
+            </div>
+            <h1 class="text-4xl md:text-5xl font-bold mb-6 tracking-tight">No Pricing. No Tiers.</h1>
+            <p class="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto">
+                Chronix, the Chronix website, and Chronix Crucible are public source projects. Use them, inspect them,
+                modify them, and help improve them.
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <div class="bg-white/[0.02] border border-white/10 p-8 rounded-3xl">
+                <h2 class="text-xl font-bold mb-3">Everything Included</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Reports, webhooks, SMS integration, custom branding, agents, jobs, and all core automation features
+                    live in the public source tree.
+                </p>
+            </div>
+
+            <div class="bg-brand-blue/5 border border-brand-blue/30 p-8 rounded-3xl shadow-2xl shadow-brand-blue/10">
+                <h2 class="text-xl font-bold mb-3">No Entitlements</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    There are no signed license keys, subscriptions, paid editions, hosted entitlement checks, or upgrade
+                    prompts in the product.
+                </p>
+            </div>
+
+            <div class="bg-white/[0.02] border border-white/10 p-8 rounded-3xl">
+                <h2 class="text-xl font-bold mb-3">Community Driven</h2>
+                <p class="text-gray-400 text-sm leading-relaxed">
+                    Bugs, feature requests, release validation, and documentation improvements belong in the open through
+                    GitHub issues and pull requests.
+                </p>
+            </div>
+        </div>
+
+        <div class="max-w-4xl mx-auto bg-gradient-to-br from-indigo-500/10 to-transparent border border-indigo-500/20 p-8 md:p-10 rounded-3xl">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+                <div class="text-center md:text-left">
+                    <h2 class="text-2xl font-bold mb-3">Source Repositories</h2>
+                    <p class="text-gray-400 text-sm max-w-xl">
+                        The public stack is split into focused repositories for the app, the website, and the Crucible
+                        release-validation suite.
+                    </p>
+                </div>
+                <div class="flex flex-col sm:flex-row md:flex-col gap-3 w-full md:w-auto">
+                    <a href="https://github.com/chronixhq/chronix" class="text-center py-3 px-5 rounded-xl bg-brand-blue font-bold hover:shadow-[0_0_20px_rgba(91,137,216,0.3)] transition">Chronix App</a>
+                    <a href="https://github.com/chronixhq/chronix-crucible" class="text-center py-3 px-5 rounded-xl bg-white/5 border border-white/10 font-bold hover:bg-white/10 transition">Chronix Crucible</a>
+                    <a href="https://github.com/chronixhq/chronix-site" class="text-center py-3 px-5 rounded-xl bg-white/5 border border-white/10 font-bold hover:bg-white/10 transition">Chronix Site</a>
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>

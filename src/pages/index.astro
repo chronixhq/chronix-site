@@ -1,0 +1,327 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+import dashboardImage from '../assets/screenshots/dashboard.png';
+import taskEditorImage from '../assets/screenshots/task-editor.png';
+import connectionsImage from '../assets/screenshots/connections.png';
+---
+
+<Layout 
+    title="Chronix | Zero-Dependency Automation"
+    description="A fully open-source, self-contained task automation platform. One binary. No external databases. Integrated persistence engine. Total sovereignty."
+>
+    <main class="min-h-screen text-white">
+        <section class="relative pt-20 pb-16 overflow-hidden">
+            <div class="max-w-7xl mx-auto px-8 relative z-10">
+                <div class="max-w-3xl">
+                    <h1 class="text-5xl sm:text-6xl md:text-8xl font-bold tracking-tighter mb-8 leading-none">
+                        Zero to Automation <br class="hidden sm:block"/>
+                        <span class="text-gray-500">in Seconds.</span>
+                    </h1>
+                    <p class="text-lg sm:text-xl text-gray-400 mb-10 max-w-2xl leading-relaxed">
+                        A fully open-source, self-contained task automation and reporting platform.
+                        One binary. No external databases. No paid tiers. Total sovereignty.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="/download" class="bg-brand-blue text-white px-8 py-4 rounded-full font-bold hover:shadow-[0_0_20px_rgba(91,137,216,0.3)] transition-all text-center">
+                            Download Now
+                        </a>
+                        <a href="https://github.com/chronixhq/chronix" class="border border-white/10 px-8 py-4 rounded-full font-bold hover:bg-white/5 transition text-center">
+                            View Source
+                        </a>
+                        <a href="/faq" class="border border-white/10 px-8 py-4 rounded-full font-bold hover:bg-white/5 transition text-center">
+                            FAQ
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Dashboard Preview -->
+                <div class="mt-16 relative">
+                    <div class="absolute inset-0 bg-brand-blue/20 blur-[120px] rounded-full scale-90 opacity-50"></div>
+                    <div class="bg-gradient-to-br from-gray-900 to-[#141c27] p-1 border border-white/10 rounded-2xl shadow-2xl relative z-10">
+                        <Image 
+                            src={dashboardImage} 
+                            alt="Chronix Dashboard" 
+                            class="rounded-xl w-full h-auto" 
+                            width={1243}
+                            height={1005}
+                            loading="eager"
+                            fetchpriority="high"
+                        />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="max-w-7xl mx-auto px-8 pb-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="p-8 border border-white/5 rounded-2xl bg-[#141c27] hover:border-indigo-500/30 transition-all shadow-xl">
+                    <h2 class="text-xl font-bold mb-3">SQL Tasking</h2>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Native support for SQLite, PostgreSQL, and MySQL.
+                    </p>
+                </div>
+                <div class="p-8 border border-white/5 rounded-2xl bg-[#141c27] hover:border-indigo-500/30 transition-all shadow-xl">
+                    <h2 class="text-xl font-bold mb-3">Shell & Scripting</h2>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Execute local or remote SSH commands with secure sudo injection and regex assertions.
+                    </p>
+                </div>
+                <div class="p-8 border border-white/5 rounded-2xl bg-[#141c27] hover:border-indigo-500/30 transition-all shadow-xl">
+                    <h2 class="text-xl font-bold mb-3">Web Tasks</h2>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        HTTP execution with JSONPath response capture and agent-proxied calls for private APIs.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-8 py-16 md:py-24 border-t border-white/5">
+            <h2 class="text-2xl md:text-3xl font-bold mb-12">Built for Precision & Sovereignty</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">01 / SECURITY</div>
+                    <h3 class="text-xl font-bold">Cryptographic Identity</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Ed25519-signed JWTs for every agent. No shared secrets. Master key encryption for all stored credentials.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">02 / SCHEDULING</div>
+                    <h3 class="text-xl font-bold">Human-Friendly Rules</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        "Last Friday of the month" or standard 5-field Cron. Active concurrency control prevents overlapping runs.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">03 / PERFORMANCE</div>
+                    <h3 class="text-xl font-bold">High-Concurrency Persistence.</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Utilizes an internal, high-performance engine with write-ahead logging for thread-safe state management.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">04 / INTEGRATION</div>
+                    <h3 class="text-xl font-bold">Response Piping</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Extract data via JSONPath from Web Tasks and pipe it into subsequent SQL or Shell steps.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">05 / OPS</div>
+                    <h3 class="text-xl font-bold">Real-Time Timeline</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Watch execution live via SSE (Server-Sent Events). Unified activity log for all system events.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">06 / REPORTING</div>
+                    <h3 class="text-xl font-bold">Automated Reporting</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Beyond just alerts, get full job output delivered via Email or SMS. Use Chronix as a scheduled reporting tool for SQL, Shell, or Web tasks.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">07 / BRANDING</div>
+                    <h3 class="text-xl font-bold">Custom Branding</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Professionalize the interface with your own logo and brand name when Chronix is running for your team or environment.
+                    </p>
+                </div>
+
+                <div class="space-y-4">
+                    <div class="text-indigo-400 font-mono text-sm">08 / TOOLING</div>
+                    <h3 class="text-xl font-bold">Sandbox Testing</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Validate logic in an interactive test dialog with mock variables before committing to a schedule.
+                    </p>
+                </div>
+
+            </div>
+            <div class="bg-white/[0.02] border border-white/10 rounded-3xl p-8 md:p-12 mt-20">
+                <h2 class="text-2xl font-bold mb-8 text-center">Engineered for the Modern Stack</h2>
+                <div class="grid grid-cols-2 md:grid-cols-5 gap-y-8 text-center">
+                    <div>
+                        <div class="text-2xl font-bold">Single</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest mt-1 text-indigo-400">Binary</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold">Zero</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest mt-1 text-indigo-400">Dependencies</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold">Server & Agent</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest mt-1 text-indigo-400">Self-Contained</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold">TLS</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest mt-1 text-indigo-400">Autopilot</div>
+                    </div>
+                    <div>
+                        <div class="text-2xl font-bold">JWT</div>
+                        <div class="text-xs text-gray-500 uppercase tracking-widest mt-1 text-indigo-400">Auth</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-8 pt-0 pb-16 md:pb-24 border-t border-white/5 relative">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-px bg-gradient-to-r from-transparent via-indigo-500/20 to-transparent"></div>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mt-16 md:mt-24">
+                <div class="order-2 lg:order-1">
+                    <div class="bg-gradient-to-br from-gray-900 to-[#141c27] p-1 border border-white/10 rounded-2xl shadow-2xl">
+                        <Image 
+                            src={taskEditorImage} 
+                            alt="Chronix Task Editor" 
+                            class="rounded-xl w-full h-auto" 
+                            width={1403}
+                            height={2407}
+                        />
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 italic text-gray-200">Refined Control</h2>
+                    <p class="text-gray-400 text-base md:text-lg mb-8 leading-relaxed">
+                        The Chronix Task Editor provides a high-performance interface for complex automation. 
+                        Configure SQL assertions, shell scripts, and web tasks with sub-second responsiveness.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Deep Assertion Engine:</strong> Verify results with assertions like "Status is ACTIVE" or latency checks.
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>JSONPath Piping:</strong> Capture response data and pass it to subsequent steps.
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Live Testing:</strong> Run and validate tasks in real-time before scheduling.
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Smart Reporting:</strong> Receive full task output via Email or SMS on a schedule.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mt-24 md:mt-32">
+                <div class="order-2 lg:order-1">
+                    <div class="bg-gradient-to-br from-gray-900 to-[#141c27] p-1 border border-white/10 rounded-2xl shadow-2xl">
+                        <Image 
+                            src={connectionsImage} 
+                            alt="Chronix Connections" 
+                            class="rounded-xl w-full h-auto" 
+                            width={1444}
+                            height={1041}
+                        />
+                    </div>
+                </div>
+                <div class="order-1 lg:order-2">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 italic text-gray-200">Unified Connectivity</h2>
+                    <p class="text-gray-400 text-base md:text-lg mb-8 leading-relaxed">
+                        Manage all your infrastructure from a single pane of glass. 
+                        Chronix supports native drivers for major databases, secure shell access, and API integrations.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Multi-Protocol:</strong> SQL (Postgres, MySQL, SQLite), SSH, and HTTP.
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Health Monitoring:</strong> Instant visibility into connection status and latency.
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center mt-24 md:mt-32">
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 italic text-gray-200">The Chronix Agent</h2>
+                    <p class="text-gray-400 text-base md:text-lg mb-8 leading-relaxed">
+                        Extend your reach into any network environment without firewall pain.
+                        Our lightweight workers "phone home" to the server using encrypted WebSockets.
+                    </p>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>MITM Protection:</strong> TOFU pinning prevents attacks in self-signed environments.
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Firewall Friendly:</strong> No inbound ports required on remote systems.
+                        </li>
+                        <li class="flex items-center gap-3 text-sm text-gray-300">
+                            <span class="text-indigo-500 font-bold">✓</span>
+                            <strong>Cryptographic Identity:</strong> Ed25519-signed JWTs for every agent.
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-gradient-to-br from-gray-900 to-[#141c27] p-1 border border-white/10 rounded-2xl shadow-2xl">
+                    <div class="bg-[#141c27] rounded-xl p-8 flex flex-col items-center justify-center text-center min-h-[300px]">
+                        <div class="w-16 h-16 bg-indigo-500/20 rounded-full flex items-center justify-center mb-4">
+                            <span class="text-indigo-400 text-2xl font-mono">CLI</span>
+                        </div>
+                        <code class="text-xs text-gray-500 mb-4 bg-gray-900 px-3 py-1 rounded">./chronix-agent register --server chronixhq.com</code>
+                        <p class="text-sm text-gray-400 font-medium">Ready in under 10 seconds.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="max-w-5xl mx-auto px-8 py-32 text-center">
+            <h2 class="text-4xl md:text-5xl font-bold mb-8 tracking-tight">
+                Ready to reclaim your <span class="text-brand-blue">sovereignty?</span>
+            </h2>
+            <p class="text-gray-400 text-lg mb-12 max-w-2xl mx-auto leading-relaxed">
+                Deploy Chronix in seconds. No complex setup, no external databases, no paid editions, just pure automation power in a single binary.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="https://github.com/chronixhq/chronix" class="bg-brand-blue text-white px-10 py-4 rounded-full font-bold hover:shadow-[0_0_20px_rgba(91,137,216,0.3)] transition-all">
+                    View on GitHub
+                </a>
+                <a href="/help" class="bg-brand-blue text-white px-10 py-4 rounded-full font-bold hover:shadow-[0_0_20px_rgba(91,137,216,0.3)] transition-all">
+                    Get Started Now
+                </a>
+                <a href="/reference" class="border border-white/10 px-10 py-4 rounded-full font-bold hover:bg-white/5 transition">
+                    Read the Manual
+                </a>
+            </div>
+        </section>
+        <section class="max-w-7xl mx-auto px-8 pb-12">
+            <div class="max-w-3xl mx-auto mt-0 px-6 py-8 bg-brand-blue/5 border border-brand-blue/20 rounded-2xl">
+                <div class="flex flex-col md:flex-row items-center justify-between gap-8 text-left">
+                    <div class="flex-1">
+                        <h3 class="text-white font-bold text-lg mb-2">Chronix Is Open Source</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed">
+                            The app, website, and Chronix Crucible validation suite are public. Follow the repos, open issues, or sign up for release and security updates.
+                        </p>
+                    </div>
+
+                    <div class="flex flex-wrap gap-3 shrink-0">
+                        <a
+                                href="/beta"
+                                class="px-5 py-2.5 bg-brand-blue text-white text-sm font-bold rounded-lg hover:shadow-[0_0_15px_rgba(91,137,216,0.3)] transition-all"
+                        >
+                            Public Builds
+                        </a>
+                        <a
+                                href="/notify-me"
+                                class="px-5 py-2.5 bg-white/5 border border-white/10 text-white text-sm font-bold rounded-lg hover:bg-white/10 transition-all"
+                        >
+                            Notify Me
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+</Layout>

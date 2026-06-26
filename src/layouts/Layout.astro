@@ -1,0 +1,27 @@
+---
+/* src/layouts/Layout.astro */
+import Nav from '../components/Nav.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+const { title, description = "Chronix is a self-contained, high-performance task automation platform with zero dependencies." } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href="/Chronix-clock.svg" />
+    <title>{title}</title>
+    <script defer src="https://umami.stratumit.net/script.js" data-website-id="12e56ce0-cc9c-483d-aa76-248a1bbaebce"></script>
+</head>
+<body class="antialiased bg-brand-navy text-white min-h-screen flex flex-col relative overflow-x-hidden">
+<div class="absolute top-0 right-0 w-[800px] h-[600px] bg-[radial-gradient(circle_at_top_right,_rgba(91,137,216,0.15)_0%,_transparent_70%)] pointer-events-none z-0"></div>
+
+<Nav />
+<main class="flex-grow relative z-10">
+    <slot />
+</main>
+<Footer />
+</body>
+</html>

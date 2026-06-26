@@ -1,0 +1,76 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { Image } from 'astro:assets';
+import dashboardImage from '../assets/screenshots/dashboard.png';
+import taskEditorImage from '../assets/screenshots/task-editor.png';
+---
+
+<Layout 
+    title="About Chronix | Self-Contained Automation"
+    description="Learn about the Chronix philosophy of zero-dependency sovereignty, integrated persistence, and cryptographic trust in task automation."
+>
+    <section class="max-w-4xl mx-auto px-8 py-16 md:py-24">
+        <h1 class="text-4xl md:text-5xl font-bold mb-12 tracking-tight">Our Philosophy</h1>
+
+        <div class="space-y-12 md:space-y-16 text-gray-400 leading-relaxed text-base md:text-lg">
+            <div class="space-y-4">
+                <h2 class="text-2xl font-bold text-white">Zero-Dependency Sovereignty</h2>
+                <p>
+                    Chronix was built on the belief that automation shouldn't require its own
+                    heavy infrastructure. We provide a <strong>single binary</strong> that contains
+                    everything you need—server, agent, and a professional React dashboard.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 gap-8">
+                <div class="bg-gradient-to-br from-gray-900 to-[#141c27] p-1 border border-white/10 rounded-2xl shadow-2xl">
+                    <Image 
+                        src={dashboardImage} 
+                        alt="Chronix Dashboard" 
+                        class="rounded-xl w-full h-auto" 
+                        width={1243}
+                        height={1005}
+                    />
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <div class="bg-gradient-to-br from-gray-900 to-[#141c27] p-1 border border-white/10 rounded-2xl shadow-2xl">
+                        <Image 
+                            src={taskEditorImage} 
+                            alt="Task Editor" 
+                            class="rounded-xl w-full h-auto" 
+                            width={1403}
+                            height={2407}
+                        />
+                    </div>
+                    <div class="flex flex-col justify-center space-y-4 px-4">
+                        <h3 class="text-white font-bold text-xl">Visual Task Control & Reporting</h3>
+                        <p class="text-sm">
+                            Manage complex SQL assertions, shell scripts, and web tasks through a refined interface. 
+                            Beyond automation, Chronix serves as a powerful reporting tool, delivering task results directly to your inbox or phone.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-12 pt-8 border-t border-white/5">
+                <div>
+                    <h3 class="text-white font-bold mb-3">Integrated Persistence Engine</h3>
+                    <p class="text-sm">
+                        All system state and execution history are managed by an internal, high-concurrency
+                        persistence engine. By eliminating external database dependencies,
+                        your data remains entirely sovereign—making backups and migrations as simple
+                        as moving a single folder. Learn more in our <a href="/faq" class="text-indigo-400 hover:underline">FAQ</a>.
+                    </p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-3">Cryptographic Trust</h3>
+                    <p class="text-sm">
+                        Security isn't an addon. From <strong>TOFU pinning</strong> in the agent
+                        system to <strong>Ed25519-signed</strong> identities, Chronix ensures
+                        secure automation in any environment.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+</Layout>

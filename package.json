@@ -1,0 +1,26 @@
+{
+  "name": "chronix-site",
+  "type": "module",
+  "license": "ISC",
+  "version": "0.0.1",
+  "scripts": {
+    "dev": "node generate-faq.js && astro dev",
+    "start": "node generate-faq.js && astro dev",
+    "build": "node generate-faq.js && astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@astrojs/mdx": "^4.3.13",
+    "@astrojs/sitemap": "^3.6.1",
+    "@astrojs/starlight": "^0.37.2",
+    "@tailwindcss/vite": "^4.1.18",
+    "astro": "^5.6.1",
+    "nodemailer": "^7.0.12",
+    "sharp": "^0.34.2",
+    "tailwindcss": "^4.1.18"
+  },
+  "devDependencies": {
+    "sass": "^1.97.2"
+  }
+}

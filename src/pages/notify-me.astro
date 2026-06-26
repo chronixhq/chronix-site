@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout 
+    title="Get Notified | Chronix"
+    description="Sign up for Chronix release, security, and project updates."
+>
+    <section class="max-w-2xl mx-auto px-8 py-24 min-h-[70vh] flex flex-col justify-center">
+        <div class="mb-12">
+            <h1 class="text-5xl font-bold mb-6 tracking-tight">Stay in the Loop.</h1>
+            <p class="text-gray-400 text-xl leading-relaxed">
+                Sign up for occasional Chronix release, security, and project updates.
+            </p>
+        </div>
+
+        <form
+                action="https://formspree.io/f/xvzgevpr"
+                method="POST"
+                class="space-y-6 bg-white/[0.02] border border-white/10 p-10 rounded-3xl"
+        >
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-widest mb-3 text-gray-500">Email Address</label>
+                <input
+                        type="email"
+                        name="email"
+                        placeholder="sysadmin@company.com"
+                        class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 focus:border-brand-blue outline-none text-white text-lg transition-all"
+                        required
+                />
+            </div>
+
+            <div>
+                <label class="block text-xs font-bold uppercase tracking-widest mb-3 text-gray-500">Interested In</label>
+                <select name="interest" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-4 outline-none text-white appearance-none cursor-pointer focus:border-brand-blue">
+                    <option value="Release Updates">Release Updates</option>
+                    <option value="Security Advisories">Security Advisories</option>
+                    <option value="Contributing">Contributing</option>
+                    <option value="Docs and Examples">Docs and Examples</option>
+                </select>
+            </div>
+
+            <input type="hidden" name="_subject" value="New Release Notification Request" />
+            <input type="hidden" name="_next" value="https://chronixhq.com/success" />
+
+            <button type="submit" class="w-full py-4 bg-brand-blue text-white rounded-xl font-bold text-lg hover:shadow-[0_0_30px_rgba(91,137,216,0.4)] transition-all transform hover:-translate-y-1">
+                Keep Me Updated
+            </button>
+
+            <p class="text-center text-gray-500 text-sm mt-6">
+                Zero spam. Only useful release, security, and project updates.
+            </p>
+        </form>
+
+        <div class="mt-12 text-center">
+            <a href="https://github.com/chronixhq/chronix" class="text-brand-blue hover:underline text-sm font-medium">View the Source on GitHub →</a>
+        </div>
+    </section>
+
+    <script>
+        // Pre-select the interest if it's in the URL
+        const urlParams = new URLSearchParams(window.location.search);
+        const interest = urlParams.get('interest');
+        if (interest) {
+            const select = document.querySelector('select[name="interest"]') as HTMLSelectElement;
+            if (select) {
+                const option = Array.from(select.options).find(opt => opt.value.toLowerCase() === interest.toLowerCase());
+                if (option) {
+                    select.value = option.value;
+                }
+            }
+        }
+    </script>
+</Layout>
